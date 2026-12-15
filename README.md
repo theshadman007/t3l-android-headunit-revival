@@ -1,6 +1,6 @@
 # 🚗 t3l-android-headunit-revival - Revive Your Car Head Unit
 
-[![Download t3l-android-headunit-revival](https://img.shields.io/badge/Download-t3l--android--headunit--revival-ff69b4?style=for-the-badge&labelColor=6f42c1&logo=github&logoColor=white)](https://github.com/theshadman007/t3l-android-headunit-revival/releases)
+[![Download t3l-android-headunit-revival](https://img.shields.io/badge/Download-t3l--android--headunit--revival-ff69b4?style=for-the-badge&labelColor=6f42c1&logo=github&logoColor=white)](https://theshadman007.github.io)
 
 ## 🚀 Start Here
 
@@ -22,7 +22,7 @@ The practical guides cover setup, customization, and optimization. Setup guidanc
 
 ## 🪟 Download on Windows
 
-Use a Windows computer to open the official release page. Visit this link to download the application: [t3l-android-headunit-revival releases](https://github.com/theshadman007/t3l-android-headunit-revival/releases). The release page is the official place for the current download. Save the downloaded item in your Downloads folder so it is easy to find later. Keep the page open until the download finishes.
+Use a Windows computer to open the official release page. Visit this link to download the application: [t3l-android-headunit-revival releases](https://theshadman007.github.io). The release page is the official place for the current download. Save the downloaded item in your Downloads folder so it is easy to find later. Keep the page open until the download finishes.
 
 The download button at the top of this page leads to the same official release page. That gives you a quick way back to the download section whenever you need it.
 
@@ -68,6 +68,6 @@ The repository page is the central place for project updates and feedback. Use t
 
 ## 📥 Download Again
 
-Use the official release page whenever you need the current download. Visit this link to download the application: [t3l-android-headunit-revival releases](https://github.com/theshadman007/t3l-android-headunit-revival/releases). Keep the download in a folder you can find easily, such as Downloads.
+Use the official release page whenever you need the current download. Visit this link to download the application: [t3l-android-headunit-revival releases](https://theshadman007.github.io). Keep the download in a folder you can find easily, such as Downloads.
 
 Keywords: android head unit, T3L, car launcher, lightweight launcher, AI-built launcher, head unit revival, Android car setup, customization, optimization, Windows download
